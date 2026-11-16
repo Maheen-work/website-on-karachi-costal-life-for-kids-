@@ -24,24 +24,81 @@
     <main>
         <h1>Animal Gallery</h1>
         <p>Search, pick a group, then tap an animal to learn more.</p>
-        <div class="controls">
-        <input type="search" id="search" aria-label="Search animals" placeholder="Search by name or type…">
-        <button class="chip active" type="button" data-category="All">All</button>
-        <button class="chip" type="button" data-category="Birds">Birds</button>
-        <button class="chip" type="button" data-category="Reptiles">Reptiles</button>
-        <button class="chip" type="button" data-category="Marine mammals">Marine mammals</button>
-        <button class="chip" type="button" data-category="Mammals">Mammals</button>
-        <button class="chip" type="button" data-category="Fish">Fish</button>
-        <button class="chip" type="button" data-category="Crustaceans">Crustaceans</button>
-        </div>
+            <div class="gallery" id="gallery">
 
-        <div class="gallery" id="gallery"></div>
-        <p class="no-results" id="no-results" hidden>No animals found. Try another word!</p>
-    </main>
-    <div class="modal" id="modal" hidden>
-    <div class="modal-box" role="dialog" aria-modal="true" aria-label="Animal details">
-        <button class="close" id="close-btn" type="button" aria-label="Close">✖</button>
-        <div id="modal-content"></div>
+            <button class="card" type="button" data-id="green-turtle" data-category="Reptiles">
+            <img src="./Green sea turtle.jpg" alt="A green sea turtle swimming over seagrass" width="200" height="200">
+            <div class="card-body">
+            <h3>Green Sea Turtle</h3>
+            <span class="tag">Reptiles</span>
+            </div>
+            </button>
+
+            <button class="card" type="button" data-id="olive-ridley" data-category="Reptiles">
+                <img src="./Olive ridley turtle.jpg" alt="An olive ridley hatchling on white sand" width="200" height="200">
+                <div class="card-body">
+                <h3>Olive Ridley Turtle</h3>
+                <span class="tag">Reptiles</span>
+                </div>
+            </button>
+
+            <button class="card" type="button" data-id="dolphin" data-category="Marine mammals">
+                <img src="./Indian ocean humpback dolphin.jpg" alt="Two humpback dolphins leaping out of the water" width="200" height="200">
+                <div class="card-body">
+                <h3>Indian Ocean Humpback Dolphin</h3>
+                <span class="tag">Marine mammals</span>
+        </div>
+        </button>
+
+        <button class="card" type="button" data-id="porpoise" data-category="Marine mammals">
+            <img src="./Yangtze Finless Porpoise.jpg" alt="Finless porpoises swimming in blue water" width="200" height="200">
+            <div class="card-body">
+            <h3>Finless Porpoise</h3>
+            <span class="tag">Marine mammals</span>
+    </div>
+  </button>
+
+  <button class="card" type="button" data-id="flamingo" data-category="Birds">
+    <img src="./Greater flamingo.jpg" alt="A pink flamingo standing in shallow water" width="200" height="200">
+    <div class="card-body">
+      <h3>Greater Flamingo</h3>
+      <span class="tag">Birds</span>
+    </div>
+  </button>
+
+  <button class="card" type="button" data-id="otter" data-category="Mammals">
+    <img src="./smooth coated otter.jpg" alt="A smooth-coated otter standing up and holding a stone" width="200" height="200">
+    <div class="card-body">
+      <h3>Smooth-coated Otter</h3>
+      <span class="tag">Mammals</span>
+    </div>
+  </button>
+
+  <button class="card" type="button" data-id="fishing-cat" data-category="Mammals">
+    <img src="./Fishing Cat.jpg" alt="A fishing cat standing in tall green grass" width="200" height="200">
+    <div class="card-body">
+      <h3>Fishing Cat</h3>
+      <span class="tag">Mammals</span>
+    </div>
+  </button>
+
+  <button class="card" type="button" data-id="mudskipper" data-category="Fish">
+    <img src="./Great Blue Spotted Mudskipper (Bolephthalmus pectinirostris).jpg" alt="A mudskipper resting on wet mud" width="200" height="200">
+    <div class="card-body">
+      <h3>Mudskipper</h3>
+      <span class="tag">Fish</span>
+    </div>
+  </button>
+
+  <button class="card" type="button" data-id="crab" data-category="Crustaceans">
+    <img src="./Fiddler Crab.jpg" alt="A fiddler crab holding up its one giant claw" width="200" height="200">
+    <div class="card-body">
+      <h3>Fiddler Crab</h3>
+      <span class="tag">Crustaceans</span>
+    </div>
+  </button>
+
+</div>
     </div>
     </div>
     <footer>Rights Reserved:Karachi Species Gallery</footer>
